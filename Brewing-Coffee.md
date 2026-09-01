@@ -2,8 +2,8 @@
 
 This guide continues from the Getting Started page; which tells you what you need to get started including where to find the crops.
 
-##Preparing the Beans
-Once your coffee crop is fully grown you may harvest the top block of the crop and let it continue growing for the next time you need coffee.
+## Preparing the Beans
+Once your [Coffee Crop](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#all-coffees) is fully grown you may harvest the top block of the crop and let it continue growing for the next time you need coffee.
 
 (image of fully grown coffee plant)
 
