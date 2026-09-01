@@ -2,7 +2,7 @@
 
 This mod adds various caffeinated drinks such as coffee, teas, and one noncaffeinated drink(ironic isn't it).
 There are new block entities to make coffee and tea as well as new crops and items
-Here is the full list of features added as of the latest update (0.0.36dev):
+Here is the full list of features added as of the latest update (0.0.36dev): [Current Features](https://github.com/Plane3d/on-caffeine/wiki/Current-Features)
 
 [Getting started](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started)
 
