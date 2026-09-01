@@ -77,7 +77,7 @@ Use the item in your hand to receive status effects such as speed 2, jump boost 
 
 Herbal tea is made up of various flowers and plants
 
-In the crafting table any 3 items of the allowed set of flowers and plants can be used to craft blended herbs, which can be used to make herbal tea. 
+In the crafting table any 3 items of the allowed set of flowers and plants can be used to craft blended herbs, which can be used to make herbal tea. The items can be placed in any shape. 
 
 Flowers and plants that can be used: Allium, Blue Orchid, Cornflower, Dandelion, Glow Berries, Oxeye Daisy, Poppy, Rose Bush, Sweet Berries, Torch Flower.
 
