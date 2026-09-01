@@ -6,9 +6,9 @@ Here is the full list of features added as of the latest update (0.0.36dev):
 
 [Getting started](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started)
 
-Brewing coffee
+[Brewing coffee](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Coffee)
 
-Brewing tea
+[Brewing tea](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea)
 
 ## Recent Updates
 
