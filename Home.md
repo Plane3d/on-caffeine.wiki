@@ -13,7 +13,7 @@ Here is the full list of features in the mod as of the latest update (0.0.36dev)
 
 ## Recent Updates
 
-## 0.0.37dev
+### 0.0.37dev
 Added Blended Herbs Recipe
 
 ### 0.0.36dev
