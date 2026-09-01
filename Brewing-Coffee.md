@@ -2,7 +2,7 @@
 
 This guide continues from the [Getting Started](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started) page; which tells you what you need to get started including where to find the crops.
 
-## Preparing the Beans
+### Preparing the Beans
 Once your [Coffee Crop](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#all-coffees) is fully grown you may harvest the top block of the crop and let it continue growing for the next time you need coffee.
 
 (image of fully grown coffee plant)
@@ -18,7 +18,7 @@ _Coffee Fruit inside the Drying Table, one coffee fruit has already finished dry
 
 Then you need to roast the Raw Coffee Beans that come from the drying table by smelting it in a furnace or smoker.
 
-## Brewing the coffee
+### Brewing the coffee
 
 Once you have the Coffee Beans now you need to brew the Coffee in a Coffee Machine such as the [Classic Coffee Machine](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#classic-coffee-machine). 
 
