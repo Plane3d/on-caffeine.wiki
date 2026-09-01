@@ -1,6 +1,6 @@
 # How to brew coffee
 
-This guide continues from the Getting Started page; which tells you what you need to get started including where to find the crops.
+This guide continues from the [Getting Started](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started) page; which tells you what you need to get started including where to find the crops.
 
 ## Preparing the Beans
 Once your [Coffee Crop](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#all-coffees) is fully grown you may harvest the top block of the crop and let it continue growing for the next time you need coffee.
