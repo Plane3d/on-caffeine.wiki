@@ -79,7 +79,7 @@ Herbal tea is made up of various flowers and plants
 
 In the crafting table any 3 items of the allowed set of flowers and plants can be used to craft blended herbs, which can be used to make herbal tea. 
 
-Flowers and plants that can be used: Allium, Blue Orchid, Cornflower, Dandelion, Glow Berries, Oxeye Daisy, Poppy, Roses, Sweet Berries, Torch Flower.
+Flowers and plants that can be used: Allium, Blue Orchid, Cornflower, Dandelion, Glow Berries, Oxeye Daisy, Poppy, Rose Bush, Sweet Berries, Torch Flower.
 
 ### Brewing the Herbal Tea
 Prepare a [Mug of Hot Water](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea#mug-of-hot-water) then put it down. Use the Blended Herbs item on the Mug of Hot Water to brew the tea.
