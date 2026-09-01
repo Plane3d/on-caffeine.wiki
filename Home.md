@@ -1,0 +1,22 @@
+# Welcome to the On Caffeine Wiki!
+
+This mod adds various caffeinated drinks such as coffee, teas, and one noncaffeinated drink(ironic isn't it).
+There are new block entities to make coffee and tea as well as new crops and items
+Here is the full list of features added as of the latest update (0.0.36dev):
+
+Getting started
+
+Brewing coffee
+
+Brewing tea
+
+## Recent Updates
+
+### 0.0.36dev
+Updated to 1.20.4
+
+### 0.0.35dev
+Changed the sound of beverages to be drinking sounds instead of eating sounds
+
+
+
