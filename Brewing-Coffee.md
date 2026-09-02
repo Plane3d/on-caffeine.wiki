@@ -39,5 +39,3 @@ _A Classic Coffee Machine with all ingredients placed inside_
 
 Once it finishes brewing you can now enjoy your hot cup of coffee!
 Use the item in your hand to receive status effects such as speed and jump boost.
-
-(Renders of item and block)
