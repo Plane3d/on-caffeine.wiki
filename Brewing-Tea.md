@@ -4,7 +4,7 @@ This guide continues from the [Getting Started](https://github.com/Plane3d/on-ca
 
 ## Mug of Hot Water
 
-(Renders of item and block)
+<img width="100" height="100" alt="Hot Water Render" src="https://github.com/user-attachments/assets/a369aea3-7176-484d-a153-10e4e7e9250c" />
 
 For your all tea you need to boil hot water for them in a Tea Kettle such as the [Classic Tea Kettle](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#classic-tea-kettle)
 
@@ -22,7 +22,7 @@ Once the Kettle finishes you will have a Mug of Hot Water which you can use to b
 
 ## Green Tea
 
-(Renders of item and block)
+<img width="115" height="115" alt="Mug Green Tea Render" src="https://github.com/user-attachments/assets/ff2f87cc-a8f2-4890-9ad0-2c0eee2cd88b" />
 
 ### Preparing the Green Tea Leaves
 
@@ -50,6 +50,8 @@ Use the item in your hand to receive status effects such as speed 1, jump boost 
 
 ## Black Tea
 
+<img width="100" height="100" alt="Mug of Black Tea Render" src="https://github.com/user-attachments/assets/9f39fb9c-f5b8-489b-a725-873cf3225c6c" />
+
 ### Preparing the Black Tea Leaves
 
 To get Black Tea Leaves you will need to put the Green Tea Leaves back through the Drying Table one more time.
@@ -71,7 +73,7 @@ Use the item in your hand to receive status effects such as speed 2, jump boost 
 
 ## Herbal Tea
 
-(Renders of block and item)
+<img width="100" height="100" alt="Herbal Tea Render" src="https://github.com/user-attachments/assets/ca4251e1-be38-4846-b961-a24b839a5a4f" />
 
 ### Preparing the Herbs
 
