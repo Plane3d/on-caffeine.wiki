@@ -60,7 +60,7 @@ _Mug of Coffee_
 
 _Coffee Fruit_
 
-_Raw Coffee_
+_Raw Coffee Beans_
 
 _Coffee Beans_
 
