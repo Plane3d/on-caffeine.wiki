@@ -40,19 +40,22 @@ A Water Bottle needed to make both coffee and tea
 ## Blocks
 
 ### Classic Coffee Machine
-(render)
+<img width="100" height="100" alt="Coffee Machine Render" src="https://github.com/user-attachments/assets/a0e3738a-133c-4ea8-bb31-498f9d058e2d" />
+
 The Classic Coffee Machine is the ideal coffee machine to get started with making coffee.
 This is the crafting recipe which requires Cobblestone, Glass, Iron, and Sticks.
 (crafting recipe image)
 
 ### Classic Tea Kettle
-(render)
+<img width="100" height="100" alt="Tea Kettle Render" src="https://github.com/user-attachments/assets/ba072ffd-6bff-487f-bb7e-5d151a9d71c9" />
+
 The Classic Tea Kettle is the ideal kettle to get started with making hot water, which will be used to brew tea.
 This is the crafting recipe which requires Cobblestone, Glass, Iron, and Sticks.
 (crafting recipe image)
 
 ### Drying Table
-(render)
+<img width="100" height="100" alt="Drying Table Render" src="https://github.com/user-attachments/assets/11beb2f0-6651-4303-a942-921cd18b7357" />
+
 The Drying Table is how you dry the tea and coffee into items that can be used to make coffee or tea. The drying table dries leaves into green and black tea, and coffee fruit into raw coffee beans.
 The crafting recipes requires iron and sticks
 (crafting recipe image)
