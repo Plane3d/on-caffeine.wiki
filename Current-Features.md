@@ -4,59 +4,65 @@ Add isometric Renders
 
 ## Blocks
 
-Drying Table
+<img width="100" height="100" alt="Drying Table Render" src="https://github.com/user-attachments/assets/11beb2f0-6651-4303-a942-921cd18b7357" />
 
-Classic Coffee Machine
+_Drying Table_
 
-Classic Tea Kettle
+<img width="100" height="100" alt="Coffee Machine Render" src="https://github.com/user-attachments/assets/a0e3738a-133c-4ea8-bb31-498f9d058e2d" />
 
-Wild Coffee
+_Classic Coffee Machine_
 
-Wild Tea
+<img width="100" height="100" alt="Tea Kettle Render" src="https://github.com/user-attachments/assets/ba072ffd-6bff-487f-bb7e-5d151a9d71c9" />
 
-Coffee Crop
+_Classic Tea Kettle_
 
-Tea Crop
+_Wild Coffee_
 
-Empty Mug
+_Wild Tea_
 
-Mug of Hot Water
+_Coffee Crop_
 
-Mug of Herbal Tea
+_Tea Crop_
 
-Mug of Green Tea
+_Empty Mug_
 
-Mug of Black Tea
+_Mug of Hot Water_
 
-Mug of Coffee
+_Mug of Herbal Tea_
+
+_Mug of Green Tea_
+
+_Mug of Black Tea_
+
+_Mug of Coffee_
 
 ## Items
 
-Coffee Fruit
+_Coffee Fruit_
 
-Raw Coffee
+_Raw Coffee_
 
-Coffee Beans
+_Coffee Beans_
 
-Tea Seeds
+_Tea Seeds_
 
-Tea Leaves
+_Tea Leaves_
 
-Green Tea Leaves
+_Green Tea Leaves_
 
-Black Tea Leaves
+_Black Tea Leaves_
 
-Blended Herbs
+_Blended Herbs_
 
-Empty Mug(item)
+_Empty Mug(item)_
 
-Mug of Hot Water(item)
+_Mug of Hot Water(item)_
 
-Mug of Herbal Tea(item)
+_Mug of Herbal Tea(item)_
 
-Mug of Green Tea(item)
+_Mug of Green Tea(item)_
 
-Mug of Black Tea(item)
+_Mug of Black Tea(item)_
 
-Mug of Coffee(item)
+_Mug of Coffee(item)_
 
