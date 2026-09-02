@@ -2,6 +2,10 @@
 
 This guide continues from the [Getting Started](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started) page; which tells you what you need to get started including where to find the crops.
 
+## Mug of Coffee
+
+<img width="100" height="100" alt="Mug of Coffee Render" src="https://github.com/user-attachments/assets/12f1c068-64d5-454f-8b8e-bc072ea8d33b" />
+
 ### Preparing the Beans
 Once your [Coffee Crop](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#all-coffees) is fully grown you may harvest the top block of the crop and let it continue growing for the next time you need coffee. You can also plant the Coffee Fruit to get more coffee plants.
 
