@@ -60,17 +60,18 @@ Use the item in your hand to receive status effects such as speed 1, jump boost 
 
 To get Black Tea Leaves you will need to put the Green Tea Leaves back through the Drying Table one more time.
 
-(Drying table gui with the green tea leaves inside, one green tea leave item has already finished drying)
+<img width="263" height="150" alt="Black Tea Drying" src="https://github.com/user-attachments/assets/ed5415ea-15fb-4ae8-9996-8e7de05af6e1" />
 
 _Green Tea Leaves inside the Drying Table, the result is Black Tea Leaves_
 
 ### Brewing the Black Tea
 
-(Renders of item and block)
-
 Prepare a [Mug of Hot Water](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea#mug-of-hot-water) then put it down. Use the Black Tea Leaves item on the Mug of Hot Water to brew the tea.
 
-(Two part image, one with mug on the ground, the other right after it brews with the steam rising)
+<img width="382" height="218" alt="Mug of Water before" src="https://github.com/user-attachments/assets/5eb5225b-58cc-41f2-a544-ee55e5ce7359" />
+<img width="382" height="218" alt="Black Tea After" src="https://github.com/user-attachments/assets/8a2972c3-27ec-4162-b8fd-3ecab53b720d" />
+
+_Before brewing the Black Tea, and after_
 
 You can now enjoy your hot cup of tea!
 Use the item in your hand to receive status effects such as speed 2, jump boost 2, and regeneration 1.
@@ -90,7 +91,10 @@ Flowers and plants that can be used: Allium, Blue Orchid, Cornflower, Dandelion,
 ### Brewing the Herbal Tea
 Prepare a [Mug of Hot Water](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea#mug-of-hot-water) then put it down. Use the Blended Herbs item on the Mug of Hot Water to brew the tea.
 
-(Two part image, one with mug on the ground, the other right after it brews with the steam rising)
+<img width="382" height="218" alt="Mug of Water before" src="https://github.com/user-attachments/assets/5eb5225b-58cc-41f2-a544-ee55e5ce7359" />
+<img width="382" height="218" alt="Herbal Tea After" src="https://github.com/user-attachments/assets/6aaec882-16f7-41f7-9a4b-2d96f97448f2" />
+
+_Before brewing the Herbal Tea, and After_
 
 You can now enjoy your hot cup of tea!
 Use the item in your hand to receive status effects such as regeneration 2.
