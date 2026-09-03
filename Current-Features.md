@@ -1,6 +1,6 @@
 # Current Features of On Caffeine
 
-Add isometric Renders
+This is the current list of all added blocks and items as of 0.0.37dev
 
 ## Blocks
 
@@ -58,31 +58,59 @@ _Mug of Coffee_
 
 ## Items
 
+<img width="86" height="86" alt="coffee_fruit" src="https://github.com/user-attachments/assets/25d36f18-de81-42e5-89e4-d822d3602d31" />
+
 _Coffee Fruit_
+
+<img width="86" height="86" alt="raw_coffee_beans" src="https://github.com/user-attachments/assets/138459f3-c56a-4719-b66e-5bc7ccee7fd6" />
 
 _Raw Coffee Beans_
 
+<img width="86" height="86" alt="coffee_beans" src="https://github.com/user-attachments/assets/0dc6e4ab-7ee4-4ecf-be03-7537827f4e19" />
+
 _Coffee Beans_
+
+<img width="86" height="86" alt="tea_seeds" src="https://github.com/user-attachments/assets/deb2f4a9-b83d-4083-ac47-39dc15bb72a9" />
 
 _Tea Seeds_
 
+<img width="86" height="86" alt="tea_leaves" src="https://github.com/user-attachments/assets/d6a5b366-3ea1-479f-bd32-057dce4b3bd7" />
+
 _Tea Leaves_
+
+<img width="86" height="86" alt="green_tea_leaves" src="https://github.com/user-attachments/assets/fab42ebb-c715-4c3c-8d6a-243daa5a13b2" />
 
 _Green Tea Leaves_
 
+<img width="86" height="86" alt="black_tea_leaves" src="https://github.com/user-attachments/assets/119ca933-9cf0-4966-b992-d694181101fc" />
+
 _Black Tea Leaves_
+
+<img width="86" height="86" alt="blended_herbs" src="https://github.com/user-attachments/assets/63908168-241a-450d-b682-c3767ca30cd1" />
 
 _Blended Herbs_
 
+<img width="86" height="86" alt="mug_empty" src="https://github.com/user-attachments/assets/fc9f3787-f4a3-4503-8282-69fa47ad3955" />
+
 _Empty Mug(item)_
+
+<img width="86" height="86" alt="mug_hot_water" src="https://github.com/user-attachments/assets/920a2865-be2a-4103-8b00-bca3fe362529" />
 
 _Mug of Hot Water(item)_
 
+<img width="86" height="86" alt="mug_herbal_tea" src="https://github.com/user-attachments/assets/814f172c-4a28-45ca-a8f2-b4d493867d7d" />
+
 _Mug of Herbal Tea(item)_
+
+<img width="86" height="86" alt="mug_green_tea" src="https://github.com/user-attachments/assets/7713daa8-ff7d-468a-a6e1-66a1d85c8d0c" />
 
 _Mug of Green Tea(item)_
 
+<img width="86" height="86" alt="mug_black_tea" src="https://github.com/user-attachments/assets/a2a8268f-73bf-4f4a-aecc-b40b1997c964" />
+
 _Mug of Black Tea(item)_
+
+<img width="86" height="86" alt="mug_coffee" src="https://github.com/user-attachments/assets/fca9a099-1a61-484c-abbd-7d41114d5ff1" />
 
 _Mug of Coffee(item)_
 
