@@ -20,7 +20,7 @@ Once you have the Coffee fruit, open a [Drying Table](https://github.com/Plane3d
 
 _Coffee Fruit inside the Drying Table, one coffee fruit has already finished drying_
 
-Then you need to roast the Raw Coffee Beans that come from the drying table by smelting it in a furnace or smoker.
+Then you need to roast the Raw Coffee Beans that come from the drying table by smelting it in a furnace.
 
 ### Brewing the coffee
 
