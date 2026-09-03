@@ -13,7 +13,7 @@ Here is the full list of features in the mod as of the latest update (0.0.38dev)
 
 ## Recent Updates
 
-## 0.0.38dev
+### 0.0.38dev
 Committed Datagen .json files
 
 ### 0.0.37dev
