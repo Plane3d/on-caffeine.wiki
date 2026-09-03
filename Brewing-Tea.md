@@ -14,7 +14,7 @@ Water Bottle
 
 Open the Tea Kettle and place all of the ingredients in their respective slots, which are visualized both in the GUI(in a lighter gray) and in the image below.
 
-(tea kettle  with all of the ingredients in it)
+<img width="308" height="144" alt="Hot water recipe" src="https://github.com/user-attachments/assets/817b1393-7744-4115-b2a5-0dccd2945d45" />
 
 _A Classic Tea Kettle with all ingredient placed inside_
 
@@ -28,13 +28,14 @@ Once the Kettle finishes you will have a Mug of Hot Water which you can use to b
 
 Once your [Tea Crop](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#green-and-black-tea) is fully grown you may harvest the entire crop to receive Tea Leaves and Tea Seeds to be replanted.
 
-(Image of fully grown tea plant)
+<img width="384" height="218" alt="grown tea" src="https://github.com/user-attachments/assets/5f9766d4-2c50-462a-9a44-a8c111c9124f" />
+
 
 _A fully grown Tea Crop_
 
 The Tea Crop Yields one Tea Leaves Item. Once you have the Tea Leaves, open a [Drying Table](https://github.com/Plane3d/on-caffeine/wiki/Getting-Started#drying-table), and place the Tea Leaves inside. The Tea Leaves will now begin drying.
 
-(Drying table gui with the tea leaves inside, one tea leave item has already finished drying)
+<img width="270" height="153" alt="Green Tea Drying" src="https://github.com/user-attachments/assets/20afcebd-98ba-44c4-845a-13861aa3a600" />
 
 _Tea Leaves inside the Drying Table, the result is Green Tea Leaves_
 
@@ -42,7 +43,10 @@ _Tea Leaves inside the Drying Table, the result is Green Tea Leaves_
 
 Prepare a [Mug of Hot Water](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea#mug-of-hot-water) then put it down. Use the Green Tea Leaves item on the Mug of Hot Water to brew the tea.
 
-(Two part image, one with mug on the ground, the other right after it brews with the steam rising)
+<img width="382" height="218" alt="Mug of Water before" src="https://github.com/user-attachments/assets/5eb5225b-58cc-41f2-a544-ee55e5ce7359" />
+<img width="382" height="218" alt="Green Tea After" src="https://github.com/user-attachments/assets/b414bf2f-5287-4765-ab6d-868c43beaf5c" />
+
+_Before brewing the Green Tea, and after_
 
 You can now enjoy your hot cup of tea!
 Use the item in your hand to receive status effects such as speed 1, jump boost 1, and regeneration 2.
