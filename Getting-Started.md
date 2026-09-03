@@ -74,7 +74,7 @@ The crafting recipes requires iron and sticks
 
 ## Next up
 
-[Brewing tea](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Coffee)
+[Brewing Coffee](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Coffee)
 
-[Brewing coffee](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea)
+[Brewing Tea](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea)
 
