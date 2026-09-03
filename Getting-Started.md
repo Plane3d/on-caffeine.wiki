@@ -60,7 +60,7 @@ The Drying Table is how you dry the tea and coffee into items that can be used t
 The crafting recipes requires iron and sticks
 (crafting recipe image)
 
-## Next you can move on to brewing tea or coffee
+## Next up
 
 [Brewing tea](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Coffee)
 
