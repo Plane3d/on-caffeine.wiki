@@ -38,4 +38,4 @@ Open the Coffee Machine and place all of the ingredients in their respective slo
 _A Classic Coffee Machine with all ingredients placed inside_
 
 Once it finishes brewing you can now enjoy your hot cup of coffee!
-Use the item in your hand to receive status effects such as speed and jump boost.
+Use the item in your hand to receive status effects such as speed.
