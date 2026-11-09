@@ -49,7 +49,7 @@ Prepare a [Mug of Hot Water](https://github.com/Plane3d/on-caffeine/wiki/Brewing
 _Before brewing the Green Tea, and after_
 
 You can now enjoy your hot cup of tea!
-Use the item in your hand to receive status effects such as speed 1, jump boost 1, and regeneration 2.
+Use the item in your hand to receive status effects such as speed 1 and regeneration 2.
 
 
 ## Black Tea
@@ -74,7 +74,7 @@ Prepare a [Mug of Hot Water](https://github.com/Plane3d/on-caffeine/wiki/Brewing
 _Before brewing the Black Tea, and after_
 
 You can now enjoy your hot cup of tea!
-Use the item in your hand to receive status effects such as speed 2, jump boost 2, and regeneration 1.
+Use the item in your hand to receive status effects such as speed 2 and regeneration 1.
 
 ## Herbal Tea
 
