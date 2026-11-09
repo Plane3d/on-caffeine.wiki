@@ -12,15 +12,14 @@ Here is the full list of features in the mod as of the latest update (0.0.38dev)
 [Brewing tea](https://github.com/Plane3d/on-caffeine/wiki/Brewing-Tea)
 
 ## Recent Updates
+### 0.0.39dev
+Removed jump boast as a status effect for certain beverages.
 
 ### 0.0.38dev
 Committed Datagen .json files
 
 ### 0.0.37dev
 Added Blended Herbs Recipe
-
-### 0.0.36dev
-Updated to 1.20.4
 
 
 
